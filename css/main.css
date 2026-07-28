@@ -1,0 +1,71 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+body {
+  background-image: url(../img/images.jpg) !important;
+
+  height: auto;
+}
+.all_body {
+  background-color: rgb(0, 0, 0, 0.7);
+  height: auto;
+}
+h6 {
+  color: yellow !important;
+}
+h6 span {
+  color: white;
+}
+.container {
+  background-color: #222;
+  height: auto;
+  padding: 20px;
+  border-radius: 10px;
+}
+.container .card_1 {
+  border: 1px solid black;
+  border-radius: 10px;
+  background-color: #333;
+  box-shadow: 0px 0px 16px 2px rgba(0, 0, 0, 0.8);
+  padding: 10px 10px;
+}
+.container .card_1 .form-control {
+  font-weight: bold;
+}
+
+.container .card_2 {
+  border: 1px solid black;
+  border-radius: 10px;
+  background-color: #333;
+  box-shadow: 0px 0px 16px 2px rgba(0, 0, 0, 0.8);
+  margin: 10px 0px;
+}
+.container .card_2 .card-body .alert {
+  width: 97%;
+  margin: 14px auto;
+  cursor: pointer;
+}
+.container .card_2 .card-body .table {
+  width: 97%;
+  margin: 15px auto;
+}
+.none {
+  display: none;
+}
+.layout {
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.8);
+  position: fixed;
+  top: 0;
+  right: 0;
+}
+.layout .modal {
+  display: block !important;
+}
+.layout .modal .modal-content {
+  background-color: black;
+  color: white;
+}
